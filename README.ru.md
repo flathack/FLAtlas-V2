@@ -12,19 +12,17 @@
 
 Он помогает просматривать, редактировать и понимать данные Freelancer с помощью практичных редакторов, 2D/3D-предпросмотра систем, моддинг-утилит и более безопасных рабочих процессов.
 
-![Предпросмотр FLAtlas](https://github.com/flathack/FLAtlas-V2/releases/download/v0.9.0/PREVIEW.png)
+![Редактор вселенной FLAtlas (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.10.0/PREVIEW.png)
 
 ## Скачать
 
-**Текущий выпуск: [FLAtlas v0.9.0 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.9.0)**
+**Текущий выпуск: [FLAtlas v0.10.0 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.10.0)**
 
-- [ZIP для Windows x64](https://github.com/flathack/FLAtlas-V2/releases/download/v0.9.0/FLAtlas-V2-v0.9.0-win-x64.zip)
-- [ZIP для Omarchy / Arch Linux x64](https://github.com/flathack/FLAtlas-V2/releases/download/v0.9.0/FLAtlas-V2-v0.9.0-linux-x64.zip)
+- [ZIP для Windows x64](https://github.com/flathack/FLAtlas-V2/releases/download/v0.10.0/FLAtlas-V2-v0.10.0-win-x64.zip)
+- [Контрольная сумма SHA-256 для Windows ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.10.0/FLAtlas-V2-v0.10.0-win-x64.zip.sha256)
+- [ZIP для Omarchy / Arch Linux x64 (v0.9.0)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.9.0/FLAtlas-V2-v0.9.0-linux-x64.zip)
 
-Новое в v0.9.0: поисковые подсказки с переходом к системам и объектам,
-навигация по файлам и использованиям IDS, черновики инфокарт с ИИ,
-улучшения сохранения, отмены действий и обновления. Контрольные суммы
-и инструкции по установке приведены на странице выпуска.
+Создавайте звёздные системы по шаблонам и проверяйте карту перед сохранением. Редактируйте анимацию сцен главного меню на временной шкале и находите реплики по фракции, базе или персонажу в аудиоменеджере.
 
 
 Самый простой способ получить FLAtlas — скачать актуальный релиз на GitHub.
