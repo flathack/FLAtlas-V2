@@ -12,17 +12,18 @@
 
 It helps you inspect, edit, and understand Freelancer data with practical editors, 2D/3D system views, modding utilities, and safer workflows for everyday mod work.
 
-![FLAtlas universe editor (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.10.0/PREVIEW.png)
+![FLAtlas universe editor (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/PREVIEW.png)
 
 ## Download
 
-**Current release: [FLAtlas v0.10.0 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.10.0)**
+**Current release: [FLAtlas v0.11.0 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.11.0)**
 
-- [Windows x64 ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.10.0/FLAtlas-V2-v0.10.0-win-x64.zip)
-- [SHA-256 for the Windows ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.10.0/FLAtlas-V2-v0.10.0-win-x64.zip.sha256)
-- [Omarchy / Arch Linux x64 ZIP (v0.9.0)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.9.0/FLAtlas-V2-v0.9.0-linux-x64.zip)
+- [Windows x64 ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-win-x64.zip)
+- [SHA-256 for the Windows ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-win-x64.zip.sha256)
+- [Omarchy / Arch Linux x64 ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-linux-x64.zip)
+- [SHA-256 for the Linux ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-linux-x64.zip.sha256)
 
-Generate star systems from blueprints and preview the map before saving. Animate main menu scenes on a timeline, or use the Audio Manager to find and edit voice lines by faction, base, or NPC.
+New in v0.11.0: an editor for ALE particle effects, and unsaved changes that appear at once in the Freelancer Open Skies live view (Open Skies 0.17.0 or newer). A review of all tools fixed data loss, crashes, and many smaller errors.
 
 
 The easiest way to get FLAtlas is the latest GitHub release.

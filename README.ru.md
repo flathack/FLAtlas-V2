@@ -12,17 +12,18 @@
 
 Он помогает просматривать, редактировать и понимать данные Freelancer с помощью практичных редакторов, 2D/3D-предпросмотра систем, моддинг-утилит и более безопасных рабочих процессов.
 
-![Редактор вселенной FLAtlas (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.10.0/PREVIEW.png)
+![Редактор вселенной FLAtlas (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/PREVIEW.png)
 
 ## Скачать
 
-**Текущий выпуск: [FLAtlas v0.10.0 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.10.0)**
+**Текущий выпуск: [FLAtlas v0.11.0 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.11.0)**
 
-- [ZIP для Windows x64](https://github.com/flathack/FLAtlas-V2/releases/download/v0.10.0/FLAtlas-V2-v0.10.0-win-x64.zip)
-- [Контрольная сумма SHA-256 для Windows ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.10.0/FLAtlas-V2-v0.10.0-win-x64.zip.sha256)
-- [ZIP для Omarchy / Arch Linux x64 (v0.9.0)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.9.0/FLAtlas-V2-v0.9.0-linux-x64.zip)
+- [ZIP для Windows x64](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-win-x64.zip)
+- [Контрольная сумма SHA-256 для Windows ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-win-x64.zip.sha256)
+- [ZIP для Omarchy / Arch Linux x64](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-linux-x64.zip)
+- [Контрольная сумма SHA-256 для Linux ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-linux-x64.zip.sha256)
 
-Создавайте звёздные системы по шаблонам и проверяйте карту перед сохранением. Редактируйте анимацию сцен главного меню на временной шкале и находите реплики по фракции, базе или персонажу в аудиоменеджере.
+Новое в v0.11.0: редактор эффектов частиц ALE, а несохранённые изменения сразу видны в живом просмотре Freelancer Open Skies (Open Skies 0.17.0 или новее). Проверка всех инструментов устранила потерю данных, сбои и множество мелких ошибок.
 
 
 Самый простой способ получить FLAtlas — скачать актуальный релиз на GitHub.

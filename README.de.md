@@ -12,17 +12,18 @@
 
 Es hilft dabei, Freelancer-Daten mit praktischen Editoren, 2D/3D-Systemansichten, Modding-Werkzeugen und sichereren Arbeitsabläufen zu prüfen, zu bearbeiten und besser zu verstehen.
 
-![Universum-Editor von FLAtlas (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.10.0/PREVIEW.png)
+![Universum-Editor von FLAtlas (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/PREVIEW.png)
 
 ## Download
 
-**Aktuelles Release: [FLAtlas v0.10.0 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.10.0)**
+**Aktuelles Release: [FLAtlas v0.11.0 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.11.0)**
 
-- [Windows-x64-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.10.0/FLAtlas-V2-v0.10.0-win-x64.zip)
-- [SHA-256-Prüfsumme für das Windows-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.10.0/FLAtlas-V2-v0.10.0-win-x64.zip.sha256)
-- [Omarchy-/Arch-Linux-x64-ZIP (v0.9.0)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.9.0/FLAtlas-V2-v0.9.0-linux-x64.zip)
+- [Windows-x64-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-win-x64.zip)
+- [SHA-256-Prüfsumme für das Windows-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-win-x64.zip.sha256)
+- [Omarchy-/Arch-Linux-x64-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-linux-x64.zip)
+- [SHA-256-Prüfsumme für das Linux-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-linux-x64.zip.sha256)
 
-Erzeuge Sternsysteme aus Vorlagen und prüfe die Karte vor dem Speichern. Animiere Hauptmenüszenen auf einer Zeitleiste oder finde und bearbeite im Audio-Manager die Sprachzeilen einer Fraktion, einer Basis oder eines NPCs.
+Neu in v0.11.0: ein Editor für ALE-Partikeleffekte und ungespeicherte Änderungen, die sofort in der Live-Ansicht von Freelancer Open Skies erscheinen (ab Open Skies 0.17.0). Eine Prüfung aller Werkzeuge hat Datenverluste, Abstürze und viele kleinere Fehler behoben.
 
 
 Der einfachste Weg zu FLAtlas ist das aktuelle GitHub-Release.
