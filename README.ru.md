@@ -12,16 +12,18 @@
 
 Он помогает просматривать, редактировать и понимать данные Freelancer с помощью практичных редакторов, 2D/3D-предпросмотра систем, моддинг-утилит и более безопасных рабочих процессов.
 
-![Редактор вселенной FLAtlas (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/PREVIEW.png)
+![Редактор вселенной FLAtlas (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.1/PREVIEW.png)
 
 ## Скачать
 
-**Текущий выпуск: [FLAtlas v0.11.0 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.11.0)**
+**Текущий выпуск: [FLAtlas v0.11.1 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.11.1)**
 
-- [ZIP для Windows x64](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-win-x64.zip)
-- [Контрольная сумма SHA-256 для Windows ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-win-x64.zip.sha256)
-- [ZIP для Omarchy / Arch Linux x64](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-linux-x64.zip)
-- [Контрольная сумма SHA-256 для Linux ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-linux-x64.zip.sha256)
+- [ZIP для Windows x64](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.1/FLAtlas-V2-v0.11.1-win-x64.zip)
+- [Контрольная сумма SHA-256 для Windows ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.1/FLAtlas-V2-v0.11.1-win-x64.zip.sha256)
+- [ZIP для Omarchy / Arch Linux x64](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.1/FLAtlas-V2-v0.11.1-linux-x64.zip)
+- [Контрольная сумма SHA-256 для Linux ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.1/FLAtlas-V2-v0.11.1-linux-x64.zip.sha256)
+
+В v0.11.1 исправлено увеличение файла `FLAtlas_resources.dll` до 4 ГБ в Windows (версии v0.9.0–v0.11.0). Увеличившийся файл снова уменьшится при записи следующего названия или инфокарты.
 
 Новое в v0.11.0: редактор эффектов частиц ALE, а несохранённые изменения сразу видны в живом просмотре Freelancer Open Skies (Open Skies 0.17.0 или новее). Проверка всех инструментов устранила потерю данных, сбои и множество мелких ошибок.
 

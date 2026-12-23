@@ -12,16 +12,18 @@
 
 Es hilft dabei, Freelancer-Daten mit praktischen Editoren, 2D/3D-Systemansichten, Modding-Werkzeugen und sichereren Arbeitsabläufen zu prüfen, zu bearbeiten und besser zu verstehen.
 
-![Universum-Editor von FLAtlas (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/PREVIEW.png)
+![Universum-Editor von FLAtlas (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.1/PREVIEW.png)
 
 ## Download
 
-**Aktuelles Release: [FLAtlas v0.11.0 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.11.0)**
+**Aktuelles Release: [FLAtlas v0.11.1 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.11.1)**
 
-- [Windows-x64-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-win-x64.zip)
-- [SHA-256-Prüfsumme für das Windows-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-win-x64.zip.sha256)
-- [Omarchy-/Arch-Linux-x64-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-linux-x64.zip)
-- [SHA-256-Prüfsumme für das Linux-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-linux-x64.zip.sha256)
+- [Windows-x64-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.1/FLAtlas-V2-v0.11.1-win-x64.zip)
+- [SHA-256-Prüfsumme für das Windows-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.1/FLAtlas-V2-v0.11.1-win-x64.zip.sha256)
+- [Omarchy-/Arch-Linux-x64-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.1/FLAtlas-V2-v0.11.1-linux-x64.zip)
+- [SHA-256-Prüfsumme für das Linux-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.1/FLAtlas-V2-v0.11.1-linux-x64.zip.sha256)
+
+v0.11.1 behebt, dass `FLAtlas_resources.dll` unter Windows in v0.9.0 bis v0.11.0 auf 4 GB anwachsen konnte. Eine angewachsene Datei schrumpft wieder, sobald der nächste Name oder die nächste Infocard hineingeschrieben wird.
 
 Neu in v0.11.0: ein Editor für ALE-Partikeleffekte und ungespeicherte Änderungen, die sofort in der Live-Ansicht von Freelancer Open Skies erscheinen (ab Open Skies 0.17.0). Eine Prüfung aller Werkzeuge hat Datenverluste, Abstürze und viele kleinere Fehler behoben.
 

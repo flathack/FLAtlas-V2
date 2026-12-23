@@ -12,16 +12,18 @@
 
 It helps you inspect, edit, and understand Freelancer data with practical editors, 2D/3D system views, modding utilities, and safer workflows for everyday mod work.
 
-![FLAtlas universe editor (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/PREVIEW.png)
+![FLAtlas universe editor (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.1/PREVIEW.png)
 
 ## Download
 
-**Current release: [FLAtlas v0.11.0 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.11.0)**
+**Current release: [FLAtlas v0.11.1 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.11.1)**
 
-- [Windows x64 ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-win-x64.zip)
-- [SHA-256 for the Windows ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-win-x64.zip.sha256)
-- [Omarchy / Arch Linux x64 ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-linux-x64.zip)
-- [SHA-256 for the Linux ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.0/FLAtlas-V2-v0.11.0-linux-x64.zip.sha256)
+- [Windows x64 ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.1/FLAtlas-V2-v0.11.1-win-x64.zip)
+- [SHA-256 for the Windows ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.1/FLAtlas-V2-v0.11.1-win-x64.zip.sha256)
+- [Omarchy / Arch Linux x64 ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.1/FLAtlas-V2-v0.11.1-linux-x64.zip)
+- [SHA-256 for the Linux ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.11.1/FLAtlas-V2-v0.11.1-linux-x64.zip.sha256)
+
+v0.11.1 fixes `FLAtlas_resources.dll` growing to 4 GB on Windows in v0.9.0 to v0.11.0. A file that has grown shrinks again with the next name or infocard written to it.
 
 New in v0.11.0: an editor for ALE particle effects, and unsaved changes that appear at once in the Freelancer Open Skies live view (Open Skies 0.17.0 or newer). A review of all tools fixed data loss, crashes, and many smaller errors.
 
