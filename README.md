@@ -12,16 +12,18 @@
 
 It helps you inspect, edit, and understand Freelancer data with practical editors, 2D/3D system views, modding utilities, and safer workflows for everyday mod work.
 
-![FLAtlas universe editor (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.0/PREVIEW.png)
+![FLAtlas universe editor (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/PREVIEW.png)
 
 ## Download
 
-**Current release: [FLAtlas v0.12.0 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.12.0)**
+**Current release: [FLAtlas v0.12.1 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.12.1)**
 
-- [Windows x64 ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.0/FLAtlas-V2-v0.12.0-win-x64.zip)
-- [SHA-256 for the Windows ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.0/FLAtlas-V2-v0.12.0-win-x64.zip.sha256)
-- [Omarchy / Arch Linux x64 ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.0/FLAtlas-V2-v0.12.0-linux-x64.zip)
-- [SHA-256 for the Linux ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.0/FLAtlas-V2-v0.12.0-linux-x64.zip.sha256)
+- [Windows x64 ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-win-x64.zip)
+- [SHA-256 for the Windows ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-win-x64.zip.sha256)
+- [Omarchy / Arch Linux x64 ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-linux-x64.zip)
+- [SHA-256 for the Linux ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-linux-x64.zip.sha256)
+
+New in v0.12.1: new systems are created in the right folder on Linux and textures of distant models no longer flicker there. Fixes in selection fields, the 3D view, the Base Builder and the patrol zones.
 
 New in v0.12.0: the 3D system view is a full system editor and shows star spheres, nebulae, asteroid fields and effects. REM mods get a planet editor for buildings and terrain, and there is an editor for THN scenes. Many errors in the system and base editors are fixed, and large systems open much faster.
 

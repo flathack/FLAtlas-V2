@@ -12,16 +12,18 @@
 
 Es hilft dabei, Freelancer-Daten mit praktischen Editoren, 2D/3D-Systemansichten, Modding-Werkzeugen und sichereren Arbeitsabläufen zu prüfen, zu bearbeiten und besser zu verstehen.
 
-![Universum-Editor von FLAtlas (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.0/PREVIEW.png)
+![Universum-Editor von FLAtlas (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/PREVIEW.png)
 
 ## Download
 
-**Aktuelles Release: [FLAtlas v0.12.0 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.12.0)**
+**Aktuelles Release: [FLAtlas v0.12.1 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.12.1)**
 
-- [Windows-x64-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.0/FLAtlas-V2-v0.12.0-win-x64.zip)
-- [SHA-256-Prüfsumme für das Windows-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.0/FLAtlas-V2-v0.12.0-win-x64.zip.sha256)
-- [Omarchy-/Arch-Linux-x64-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.0/FLAtlas-V2-v0.12.0-linux-x64.zip)
-- [SHA-256-Prüfsumme für das Linux-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.0/FLAtlas-V2-v0.12.0-linux-x64.zip.sha256)
+- [Windows-x64-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-win-x64.zip)
+- [SHA-256-Prüfsumme für das Windows-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-win-x64.zip.sha256)
+- [Omarchy-/Arch-Linux-x64-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-linux-x64.zip)
+- [SHA-256-Prüfsumme für das Linux-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-linux-x64.zip.sha256)
+
+Neu in v0.12.1: Neue Systeme landen unter Linux im richtigen Ordner, und Texturen entfernter Modelle flimmern dort nicht mehr. Dazu Korrekturen in Auswahlfeldern, 3D-Ansicht, Base Builder und Patrouillenzonen.
 
 Neu in v0.12.0: Die 3D-Systemansicht ist ein vollständiger Systemeditor und zeigt Sternenhimmel, Nebel, Asteroidenfelder und Effekte. Für REM-Mods gibt es einen Planeten-Editor für Gebäude und Gelände, dazu einen Editor für THN-Szenen. Viele Fehler im System- und Basis-Editor sind behoben, und große Systeme öffnen viel schneller.
 
