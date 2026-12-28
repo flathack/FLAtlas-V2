@@ -12,16 +12,18 @@
 
 It helps you inspect, edit, and understand Freelancer data with practical editors, 2D/3D system views, modding utilities, and safer workflows for everyday mod work.
 
-![FLAtlas universe editor (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/PREVIEW.png)
+![FLAtlas universe editor (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.13.0/PREVIEW.png)
 
 ## Download
 
-**Current release: [FLAtlas v0.12.1 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.12.1)**
+**Current release: [FLAtlas v0.13.0 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.13.0)**
 
-- [Windows x64 ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-win-x64.zip)
-- [SHA-256 for the Windows ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-win-x64.zip.sha256)
-- [Omarchy / Arch Linux x64 ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-linux-x64.zip)
-- [SHA-256 for the Linux ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-linux-x64.zip.sha256)
+- [Windows x64 ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.13.0/FLAtlas-V2-v0.13.0-win-x64.zip)
+- [SHA-256 for the Windows ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.13.0/FLAtlas-V2-v0.13.0-win-x64.zip.sha256)
+- [Omarchy / Arch Linux x64 ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.13.0/FLAtlas-V2-v0.13.0-linux-x64.zip)
+- [SHA-256 for the Linux ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.13.0/FLAtlas-V2-v0.13.0-linux-x64.zip.sha256)
+
+FLAtlas v0.13.0 lets you generate planets, rings and skies, compare six system layouts and check routes before placing a system. The mod manager now supports Git checkpoints and side-by-side comparisons. The INI editor explains keys as you type.
 
 New in v0.12.1: new systems are created in the right folder on Linux and textures of distant models no longer flicker there. Fixes in selection fields, the 3D view, the Base Builder and the patrol zones.
 

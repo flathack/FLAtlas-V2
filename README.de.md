@@ -12,16 +12,18 @@
 
 Es hilft dabei, Freelancer-Daten mit praktischen Editoren, 2D/3D-Systemansichten, Modding-Werkzeugen und sichereren Arbeitsabläufen zu prüfen, zu bearbeiten und besser zu verstehen.
 
-![Universum-Editor von FLAtlas (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/PREVIEW.png)
+![Universum-Editor von FLAtlas (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.13.0/PREVIEW.png)
 
 ## Download
 
-**Aktuelles Release: [FLAtlas v0.12.1 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.12.1)**
+**Aktuelles Release: [FLAtlas v0.13.0 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.13.0)**
 
-- [Windows-x64-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-win-x64.zip)
-- [SHA-256-Prüfsumme für das Windows-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-win-x64.zip.sha256)
-- [Omarchy-/Arch-Linux-x64-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-linux-x64.zip)
-- [SHA-256-Prüfsumme für das Linux-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-linux-x64.zip.sha256)
+- [Windows-x64-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.13.0/FLAtlas-V2-v0.13.0-win-x64.zip)
+- [SHA-256-Prüfsumme für das Windows-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.13.0/FLAtlas-V2-v0.13.0-win-x64.zip.sha256)
+- [Omarchy-/Arch-Linux-x64-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.13.0/FLAtlas-V2-v0.13.0-linux-x64.zip)
+- [SHA-256-Prüfsumme für das Linux-ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.13.0/FLAtlas-V2-v0.13.0-linux-x64.zip.sha256)
+
+Mit FLAtlas v0.13.0 kannst du Planeten, Ringe und Sternenhimmel erzeugen, sechs Systementwürfe vergleichen und vor dem Platzieren die Routen prüfen. Der Mod-Manager bietet Git-Sicherungspunkte und einen direkten Dateivergleich. Der INI-Editor erklärt Schlüssel beim Tippen.
 
 Neu in v0.12.1: Neue Systeme landen unter Linux im richtigen Ordner, und Texturen entfernter Modelle flimmern dort nicht mehr. Dazu Korrekturen in Auswahlfeldern, 3D-Ansicht, Base Builder und Patrouillenzonen.
 

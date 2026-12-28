@@ -12,16 +12,18 @@
 
 Он помогает просматривать, редактировать и понимать данные Freelancer с помощью практичных редакторов, 2D/3D-предпросмотра систем, моддинг-утилит и более безопасных рабочих процессов.
 
-![Редактор вселенной FLAtlas (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/PREVIEW.png)
+![Редактор вселенной FLAtlas (v0.8.5)](https://github.com/flathack/FLAtlas-V2/releases/download/v0.13.0/PREVIEW.png)
 
 ## Скачать
 
-**Текущий выпуск: [FLAtlas v0.12.1 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.12.1)**
+**Текущий выпуск: [FLAtlas v0.13.0 Beta](https://github.com/flathack/FLAtlas-V2/releases/tag/v0.13.0)**
 
-- [ZIP для Windows x64](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-win-x64.zip)
-- [Контрольная сумма SHA-256 для Windows ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-win-x64.zip.sha256)
-- [ZIP для Omarchy / Arch Linux x64](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-linux-x64.zip)
-- [Контрольная сумма SHA-256 для Linux ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.12.1/FLAtlas-V2-v0.12.1-linux-x64.zip.sha256)
+- [ZIP для Windows x64](https://github.com/flathack/FLAtlas-V2/releases/download/v0.13.0/FLAtlas-V2-v0.13.0-win-x64.zip)
+- [Контрольная сумма SHA-256 для Windows ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.13.0/FLAtlas-V2-v0.13.0-win-x64.zip.sha256)
+- [ZIP для Omarchy / Arch Linux x64](https://github.com/flathack/FLAtlas-V2/releases/download/v0.13.0/FLAtlas-V2-v0.13.0-linux-x64.zip)
+- [Контрольная сумма SHA-256 для Linux ZIP](https://github.com/flathack/FLAtlas-V2/releases/download/v0.13.0/FLAtlas-V2-v0.13.0-linux-x64.zip.sha256)
+
+В FLAtlas v0.13.0 можно создавать планеты, кольца и звёздное небо, сравнивать шесть вариантов системы и проверять маршруты до размещения. В менеджере модов появились контрольные точки Git и сравнение файлов. Редактор INI объясняет назначение ключей при вводе.
 
 Новое в v0.12.1: в Linux новые системы создаются в правильной папке, а текстуры удалённых моделей больше не мерцают. Исправления в полях выбора, трёхмерном виде, Base Builder и патрульных зонах.
 
